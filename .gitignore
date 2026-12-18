@@ -1,0 +1,8 @@
+*.apk
+*.apks
+*.dex
+*.pcap
+*.pcapng
+*.har
+__pycache__/
+.venv/
